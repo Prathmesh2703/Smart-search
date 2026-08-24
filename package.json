@@ -1,0 +1,16 @@
+{
+  "name": "barrister-ai-search-demo",
+  "version": "1.0.0",
+  "description": "Demo: AI-powered natural language search for a barrister directory",
+  "main": "server.js",
+  "scripts": {
+    "prepare-data": "node data/prepare-data.js",
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.32.1",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1"
+  }
+}
